@@ -1,0 +1,6 @@
+chroma_db/
+rag-env/
+config.json
+__pycache__/
+*.pyc
+.env
