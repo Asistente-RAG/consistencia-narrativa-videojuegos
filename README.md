@@ -79,17 +79,8 @@ Abre tu navegador en `http://localhost:8501`
 
 ## Estructura del proyecto
 
-rag-rpg/
-├── lore/                    # Corpus de documentos
-│   ├── personajes/          # Un .md por personaje
-│   ├── regiones/            # Un .md por región
-│   ├── historia/            # Timeline y eventos
-│   ├── facciones/           # Grupos y organizaciones
-│   ├── mecanicas/           # Reglas del mundo
-│   └── artefactos/          # Objetos únicos
-├── chatbot_lore.py          # Aplicación principal
-├── indexar_lore.py          # Script de indexación
-└── README.md
+<img width="294" height="312" alt="image" src="https://github.com/user-attachments/assets/c28ee759-f041-4ac5-8466-ac94b336886a" />
+
 
 ---
 
